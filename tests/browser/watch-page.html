@@ -1,0 +1,27 @@
+<!doctype html><!-- 假的影片頁：只有外掛會用到的元素，結構照 2026 年 12 月的 YouTube --><html lang="zh-Hant-TW" DARK><head><meta charset="utf-8"><title>火鍋店閒聊 - YouTube</title>
+<style>
+html{--p:#fff;--t:#0f0f0f;--m:#606060;--s:#f2f2f2}html[dark]{--p:#0f0f0f;--t:#f1f1f1;--m:#aaa;--s:#272727}
+body{margin:0;background:var(--p);color:var(--t);font:14px/1.4 Roboto,"Noto Sans TC","Noto Sans CJK TC",sans-serif}
+#mast{height:56px;display:flex;align-items:center;justify-content:center}#mast div{width:520px;height:38px;border-radius:20px;border:1px solid color-mix(in srgb,var(--m) 40%,transparent)}
+ytd-watch-flexy{display:flex;max-width:1754px;margin:0 auto;padding:12px 24px 0;gap:24px;box-sizing:border-box}
+#primary{flex:1;min-width:0}#secondary{width:402px;flex:none}ytd-watch-flexy:not([is-two-columns_]){display:block}ytd-watch-flexy:not([is-two-columns_]) #secondary{display:none}
+#movie_player{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.html5-video-container{position:relative;z-index:10}video{position:absolute;left:0;top:0;width:100%}#movie_player>.html5-video-container{height:0}#movie_player video{height:auto}#scene{position:absolute;left:0;top:0;width:100%;pointer-events:none}
+.ytp-chrome-bottom{position:absolute;left:12px;right:12px;bottom:0;height:59px;z-index:59}.ytp-progress-bar-container{height:4px;background:#ffffff55}.ytp-progress-bar-container i{display:block;height:4px;background:#f03;width:0}
+.ytp-chrome-controls{display:flex;height:55px;justify-content:space-between;align-items:center;color:#fff}.ytp-right-controls,.ytp-right-controls-left{display:flex}.ytp-button{width:48px;height:40px;border:0;background:none;color:#fff;padding:0;cursor:pointer}
+.ytp-autohide .ytp-chrome-bottom{opacity:0}
+.ytp-caption-window-container{position:absolute;inset:0}.cap{position:absolute;bottom:70px;left:40%;background:#000c;padding:4px 8px}
+h1{font-size:20px;margin:12px 0}#meta{display:flex;gap:12px;align-items:center;color:var(--m)}#meta i{width:40px;height:40px;border-radius:50%;background:var(--s)}
+#related div{display:flex;gap:8px;margin-bottom:12px}#related i{width:168px;height:94px;border-radius:8px;background:var(--s)}#related b{flex:1;height:14px;border-radius:4px;background:var(--s);margin-top:6px}
+</style></head><body><div id="mast"><div></div></div>
+<ytd-watch-flexy is-two-columns_><div id="primary"><div id="primary-inner"><div id="player"><div id="movie_player" class="html5-video-player ytp-delhi-modern ytp-autohide" tabindex="-1">
+<div class="html5-video-container"><video class="video-stream html5-main-video" muted></video><img id="scene" src="/scene.svg" alt=""></div><div class="ytp-caption-window-container"></div>
+<div class="ytp-chrome-bottom"><div class="ytp-progress-bar-container"><i></i></div><div class="ytp-chrome-controls"><div>▶&nbsp; <span id="tm"></span></div><div class="ytp-right-controls"><div class="ytp-right-controls-left"><button class="ytp-subtitles-button ytp-button">CC</button><button class="ytp-button ytp-settings-button">⚙</button></div></div></div></div>
+</div></div><div id="below"><ytd-watch-metadata><h1>火鍋店閒聊：湯頭到底怎麼選</h1><div id="meta"><i></i>示範頻道</div></ytd-watch-metadata></div></div></div>
+<div id="secondary"><div id="secondary-inner"><div id="related"><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div><div><i></i><b></b></div></div></div></div></ytd-watch-flexy>
+<script>
+window.keys=[];document.addEventListener('keydown',e=>keys.push(e.key));
+const v=document.querySelector('video');fetch('/blank.webm').then(r=>r.blob()).then(b=>{v.src=URL.createObjectURL(b)});
+v.addEventListener('timeupdate',()=>{document.querySelector('.ytp-progress-bar-container i').style.width=v.currentTime/v.duration*100+'%';document.getElementById('tm').textContent=Math.floor(v.currentTime/60)+':'+String(Math.floor(v.currentTime%60)).padStart(2,'0')});
+document.getElementById('movie_player').addEventListener('click',()=>window.pclick=(window.pclick||0)+1);
+</script></body></html>

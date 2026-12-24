@@ -1,0 +1,14 @@
+node_modules/
+dist/
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+
+# 字幕專案：影音、模型輸出、聲紋都不進版本庫
+/projects/
+*.wav
+*.npy
+*.onnx
+build/
