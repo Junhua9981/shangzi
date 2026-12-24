@@ -1,8 +1,20 @@
-<img src="store/icon.svg" width="96" height="96" alt="">
+<p align="center">
+  <img src="store/icon.svg" width="96" height="96" alt="上字的圖示">
+</p>
 
-# 上字
+<h1 align="center">上字</h1>
 
-**在 YouTube 載入自己的字幕，每位講者有自己的顏色和名字。**
+<p align="center">
+  <a href="https://github.com/Junhua9981/shangzi/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/Junhua9981/shangzi/test.yml?branch=main&amp;label=CI&amp;logo=github" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-0a7bbb" alt="License: Apache 2.0"></a>
+  <a href="https://github.com/Junhua9981/shangzi/stargazers"><img src="https://img.shields.io/github/stars/Junhua9981/shangzi?label=stars&amp;logo=github&amp;style=flat&amp;color=0a7bbb" alt="GitHub stars"></a>
+  <a href="extension"><img src="https://img.shields.io/badge/Chrome-123%2B-4285F4?logo=googlechrome&amp;logoColor=white" alt="Chrome 123+"></a>
+  <a href="pipeline"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.11+"></a>
+</p>
+
+<p align="center">
+  <b>在 YouTube 載入自己的字幕，每位講者有自己的顏色和名字。</b>
+</p>
 
 ![影片旁邊有逐字稿，字幕標出說話的人](store/images/screenshot-1-speakers.png)
 
