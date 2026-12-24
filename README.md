@@ -1,3 +1,5 @@
+<img src="store/icon.svg" width="96" height="96" alt="">
+
 # 上字
 
 **在 YouTube 載入自己的字幕，每位講者有自己的顏色和名字。**
@@ -96,6 +98,7 @@ npm test                  # 字幕檔讀寫
 npm run test:browser      # 在瀏覽器裡操作外掛
 npm run zip               # 打包成 dist/shangzi-版本.zip
 npm run screenshots       # 重拍商店截圖
+npm run icons             # 從 store/icon.svg 重做圖示和分享圖
 
 pip install -e "pipeline[dev]" && pytest pipeline    # 不用顯示卡
 ```

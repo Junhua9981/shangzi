@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" stroke-width="24" stroke-linecap="round">
+  <title>上字</title>
+  <!-- 「上」字三筆，每一筆是一位講者的字幕；兩個人同時說話的地方混色。所有邊都落在 8 的倍數，縮到 16px 還是清楚 -->
+  <defs><clipPath id="v"><rect x="48" y="16" width="24" height="96" rx="12"/></clipPath></defs>
+  <rect width="128" height="128" rx="28" fill="#262a72"/>
+  <path d="M60 60H92" stroke="#4db5ff"/>
+  <path d="M28 100H100" stroke="#ffcb3d"/>
+  <path d="M60 28V100" stroke="#ff6b9a"/>
+  <g clip-path="url(#v)">
+    <path d="M60 60H92" stroke="#a06bff"/>
+    <path d="M28 100H100" stroke="#ff8a38"/>
+  </g>
+</svg>

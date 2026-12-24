@@ -318,7 +318,7 @@
       if (app.open) app.panel.host.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     },
   });
-  app.btn.append(icon.zi(24));
+  app.btn.append(icon.shang(24));
   if (SZ.Pip.supported) {
     app.pipBtn = h('button', {
       class: 'ytp-button shangzi-btn',

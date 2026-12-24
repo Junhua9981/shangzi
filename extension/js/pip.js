@@ -64,7 +64,7 @@
       this.time = h('div', { id: 'time' });
       this.fill = h('i', {});
       this.seekBar = h('div', { id: 'seek', onpointerdown: (e) => this.scrub(e) }, this.fill);
-      this.ccBtn = button('字幕（C）', () => app.setOn(!app.on), icon.zi(22));
+      this.ccBtn = button('字幕（C）', () => app.setOn(!app.on), icon.shang(22));
       this.bar = h('div', { id: 'bar' }, this.seekBar, h('div', { id: 'row' }, this.playBtn, this.muteBtn, this.time, this.ccBtn, button('放回分頁', () => win.close(), svg(['M4 5h16v14H4z', 'M9.500 14.500L15 9M10.500 9H15v4.500'], 22))));
       doc.body.append(this.view, this.bar, h('div', { id: 'ad' }, '廣告播放中，要略過請回到分頁'));
 
