@@ -1,0 +1,25 @@
+:root{--bg:#fff;--ink:#0f0f0f;--mute:#606060;--rule:rgba(0,0,0,.1);--fill:rgba(0,0,0,.05);--fill-h:rgba(0,0,0,.1);--inv:#fff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f0f;--ink:#f1f1f1;--mute:#aaa;--rule:rgba(255,255,255,.2);--fill:rgba(255,255,255,.1);--fill-h:rgba(255,255,255,.2);--inv:#0f0f0f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/24px "Roboto","Noto Sans TC","PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+h1{display:flex;align-items:center;gap:12px;font-size:36px;line-height:50px;font-weight:700;margin:0 0 24px}
+h2{font-size:20px;line-height:28px;font-weight:700;margin:48px 0 12px}
+.lead{font-size:20px;line-height:28px;margin:0 0 16px;text-wrap:balance}
+ul{margin:0;padding-left:1.2em}
+li{margin:6px 0}
+.note{color:var(--mute);font-size:14px;line-height:20px;margin:16px 0}
+.btn{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:18px;font-size:14px;font-weight:500;background:var(--ink);color:var(--inv);text-decoration:none}
+.btn:hover{opacity:.88}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#list{list-style:none;margin:0 -12px;padding:0}
+#list li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:start;margin:0;padding:12px;border-radius:12px}
+#list li:hover{background:var(--fill)}
+#list a{color:inherit;text-decoration:none;font-weight:500}
+#list a:hover{text-decoration:underline;text-underline-offset:3px}
+#list small{grid-column:1;color:var(--mute);font-size:14px;line-height:20px}
+#list .cast{display:flex;flex-wrap:wrap;gap:4px 12px;grid-column:1;margin-top:4px}
+#list .cast span{display:flex;align-items:center;gap:6px;font-size:13px;line-height:18px}
+#list .cast i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+#list button{grid-column:2;grid-row:1/3;font:500 14px/36px inherit;font-family:inherit;color:var(--ink);background:none;border:0;cursor:pointer;height:36px;padding:0 16px;border-radius:18px}
+#list button:hover{background:var(--fill-h)}

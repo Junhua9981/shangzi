@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>上字：我的字幕</title>
+<link rel="stylesheet" href="library.css">
+<main>
+  <h1><img src="icons/128.png" alt="" width="64" height="64">上字</h1>
+  <section id="how">
+    <p class="lead">打開 YouTube 影片，把字幕檔拖到畫面上，就能看了。</p>
+    <ul>
+      <li>SRT、VTT、ASS、SBV、SUB、SMI、LRC、TTML、YTT 和 Whisper 的 JSON 都能讀。</li>
+      <li>檔案裡有寫講者的話，每個人會有自己的顏色和名字。</li>
+      <li>子母視窗裡只有影片和字幕，會浮在最上層，切到別的程式也看得到。</li>
+      <li>影片旁邊的逐字稿可以點句跳轉、直接改字，改完再匯出。</li>
+      <li>字幕只存在這個瀏覽器裡，不會上傳到任何地方。</li>
+    </ul>
+    <p class="note">安裝前就開著的 YouTube 分頁，要先重新整理一次。</p>
+    <p><a class="btn" href="https://www.youtube.com/">打開 YouTube</a></p>
+  </section>
+  <section id="mine" hidden>
+    <h2>我的字幕</h2>
+    <ol id="list"></ol>
+  </section>
+</main>
+<script src="js/parse.js"></script>
+<script src="js/base.js"></script>
+<script src="library.js"></script>
+</html>

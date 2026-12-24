@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "上字：在 YouTube 載入自己的字幕",
+  "short_name": "上字",
+  "version": "1.0.0",
+  "description": "把 SRT、VTT、ASS 等字幕檔拖到 YouTube 影片上就能看。每位講者有自己的顏色和名字，還能點句跳轉、直接改字、匯出。",
+  "minimum_chrome_version": "123",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "上字", "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png" } },
+  "background": { "service_worker": "sw.js" },
+  "permissions": ["storage", "unlimitedStorage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["page.css"],
+      "js": ["js/parse.js", "js/base.js", "js/styles.js", "js/overlay.js", "js/pip.js", "js/panel.js", "js/main.js"],
+      "run_at": "document_idle"
+    },
+    { "matches": ["https://www.youtube.com/*"], "js": ["js/bridge.js"], "run_at": "document_idle", "world": "MAIN" }
+  ],
+  "web_accessible_resources": [{ "resources": ["page.css", "fonts/*.woff2"], "matches": ["https://www.youtube.com/*"] }]
+}
