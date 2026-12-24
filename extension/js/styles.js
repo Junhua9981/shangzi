@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 樣式表都放在 shadow root 裡，不會跟 YouTube 互相影響
 (() => {
   const SZ = (globalThis.SZ ||= {});

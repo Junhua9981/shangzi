@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """把校對好的句子和名字合起來，寫出成品。"""
 from __future__ import annotations
 

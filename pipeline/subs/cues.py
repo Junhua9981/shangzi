@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """句子 → 字幕格：太長的拆開，太短又搶話的併成兩行，並讓每一格停留夠久、不重疊。"""
 from __future__ import annotations
 

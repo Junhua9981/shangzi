@@ -2,6 +2,7 @@
   "name": "shangzi",
   "version": "1.0.0",
   "private": true,
+  "license": "Apache-2.0",
   "description": "在 YouTube 載入自己的字幕，每位講者有自己的顏色和名字",
   "scripts": {
     "test": "node --test tests/*.test.js",

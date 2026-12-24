@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """語音辨識。
 
 第一個模型 MOSS-Transcribe-Diarize 同時給文字、時間和講者編號，字幕以它為準。

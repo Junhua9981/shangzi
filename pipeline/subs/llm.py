@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """選用：請語言模型先校對一輪，或猜每堆聲音是誰。
 
 任何 OpenAI 相容的服務都能接，自己架的 vLLM 也行。模型只能照編號改字，

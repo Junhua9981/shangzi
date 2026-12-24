@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """寫出字幕檔。每一格是 (開始, 結束, [(講者或 None, 文字)])。"""
 from __future__ import annotations
 

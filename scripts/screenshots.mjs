@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 重拍商店截圖（1280×800）。畫面是自己畫的火鍋店，對話是虛構的。
 import fs from 'node:fs';
 import path from 'node:path';

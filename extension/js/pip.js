@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 子母視窗：把影片搬到一個永遠在最上層的小視窗，裡面只有影片和字幕。
 // 用的是 Chrome 的 Document Picture-in-Picture，一般的子母畫面放不了自己的字幕。
 (() => {

@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """校對稿：把三次聽到的不同結果排在一起，只要看有差異的地方。"""
 from __future__ import annotations
 

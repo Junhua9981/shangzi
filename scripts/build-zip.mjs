@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 把 extension/ 打包成可以上傳商店的 zip。同樣的內容永遠產生同樣的檔案。
 import fs from 'node:fs';
 import path from 'node:path';

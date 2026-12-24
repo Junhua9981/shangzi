@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """影音檔 → 16 kHz 單聲道 wav，也負責從影片裡抓畫面。"""
 from __future__ import annotations
 

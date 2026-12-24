@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """讀影片畫面上的字卡：人名、隊名、比數常常寫在畫面上，比用聽的準。"""
 from __future__ import annotations
 

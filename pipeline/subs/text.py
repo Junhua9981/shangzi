@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """文字整理：簡轉繁、專案裡固定要改的字、標點換成空格。"""
 from __future__ import annotations
 

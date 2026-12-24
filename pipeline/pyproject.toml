@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,7 @@ name = "shangzi-subs"
 version = "1.0.0"
 description = "多人搶話的影片：語音辨識、校對、認出誰在說話，輸出有名字和顏色的字幕"
 requires-python = ">=3.11"
+license = "Apache-2.0"
 dependencies = [
   "numpy>=1.26",
   "soundfile>=0.12",

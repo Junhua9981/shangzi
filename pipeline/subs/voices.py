@@ -1,3 +1,5 @@
+# 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+# SPDX-License-Identifier: Apache-2.0
 """認出誰在說話。
 
 辨識模型只會說「這一塊裡的 1 號、2 號」，每一塊編號都重來，也不知道名字。這裡分三步：

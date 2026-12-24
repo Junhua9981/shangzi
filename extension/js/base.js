@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 共用：建 DOM、圖示、講者顏色、存檔
 (() => {
   const SZ = (globalThis.SZ ||= {});

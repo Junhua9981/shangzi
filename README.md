@@ -26,7 +26,7 @@
 
 ### 安裝
 
-還沒上架，先用開發人員模式裝：
+沒有放上 Chrome 商店，用開發人員模式裝：
 
 1. 下載這個倉庫（Code → Download ZIP）並解壓縮。
 2. 打開 `chrome://extensions`，開啟右上角的「開發人員模式」。
@@ -107,7 +107,7 @@ pip install -e "pipeline[dev]" && pytest pipeline    # 不用顯示卡
 - `js/overlay.js` 影片上的字幕，`js/pip.js` 子母視窗，`js/panel.js` 旁邊的面板，`js/styles.js` 所有樣式。
 - `js/bridge.js` 唯一在 YouTube 自己環境裡執行的程式，只負責請播放器跳到某個時間。
 
-上架步驟和要貼的文字在 [store/README.md](store/README.md)。
+想自己上架的話，步驟和文案在 [store/README.md](store/README.md)。
 
 ## 用到的東西
 
@@ -118,6 +118,17 @@ pip install -e "pipeline[dev]" && pytest pipeline    # 不用顯示卡
 
 截圖裡的畫面是自己畫的，對話是虛構的。本專案與 YouTube、Google 無關。
 
+## 授權
+
+程式碼用 [Apache License 2.0](LICENSE)。可以自由使用、修改和散布，也可以商用，條件是：
+
+- 附上 [`LICENSE`](LICENSE) 和 [`NOTICE`](NOTICE)，保留裡面的署名和程式檔開頭的版權宣告。
+- 改過的檔案要註明有改過。
+
+用在產品裡的話，請在「關於」或說明頁寫上「使用 [上字 shangzi](https://github.com/Junhua9981/shangzi)，作者 Junhua9981」。這一句是希望，不是授權條件。
+
+內附的粉圓字體是 SIL OFL 1.1。語音辨識和聲紋模型不在這個倉庫裡，各有自己的授權。
+
 ---
 
-**In English:** *Shangzi* is a Chrome extension that loads your own subtitle files on YouTube, with a colour and name for each speaker, a searchable editable transcript, and an always-on-top window that shows only the video and subtitles. The repository also contains a Python pipeline that turns multi-speaker videos into speaker-labelled subtitles (ASR, review sheet, voice matching). The interface is in Traditional Chinese.
+**In English:** *Shangzi* is a Chrome extension that loads your own subtitle files on YouTube, with a colour and name for each speaker, a searchable editable transcript, and an always-on-top window that shows only the video and subtitles. The repository also contains a Python pipeline that turns multi-speaker videos into speaker-labelled subtitles (ASR, review sheet, voice matching). The interface is in Traditional Chinese. It is not on the Chrome Web Store: download the repository and load the `extension` folder as an unpacked extension. Licensed under Apache 2.0; keep the `NOTICE` file when you redistribute it.

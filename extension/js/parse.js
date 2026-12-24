@@ -1,3 +1,5 @@
+// 上字 shangzi  Copyright 2026 Junhua9981  https://github.com/Junhua9981/shangzi
+// SPDX-License-Identifier: Apache-2.0
 // 字幕檔的讀與寫。純函式，不碰畫面。
 // 讀：SRT、WebVTT、ASS/SSA、SBV、SUB、SMI、LRC、TTML/DFXP、YouTube 的 YTT/SRV、JSON（YouTube、Whisper）
 // 寫：SRT、WebVTT、YTT
