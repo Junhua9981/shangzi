@@ -1,0 +1,39 @@
+title = "火鍋店閒聊"
+
+# 每一集一段。url 選填，填了之後校對清單上的時間可以點
+[[episode]]
+id = "ep1"
+media = "media/ep1.mp4"
+url = "https://youtu.be/影片代號"
+
+# 會提示給辨識模型。人名和專有名詞寫越準，聽錯越少
+[words]
+people = ["阿芳", "小宇", "美玲", "大鬍"]
+terms = ["鴛鴦鍋", "王子麵", "茼蒿", "沙茶", "昆布"]
+
+# 模型固定會聽錯的字，每一句都會換
+[replace]
+"元央鍋" = "鴛鴦鍋"
+
+# 需要更細的規則時用正規表示式，換成 - 代表刪掉整句
+# [[pattern]]
+# find = '^嗯+$'
+# to = '-'
+
+[asr]
+workers = 1          # 同時跑幾個程序。24 GB 的顯示卡可以開到 4，比較快
+second_pass = true   # 要不要再聽兩次當對照
+
+[names]
+min_similarity = 0.55   # 像到這個程度才標名字
+min_margin = 0.09       # 而且要比第二像的人多這麼多。調高會更準，但留白更多
+
+# 選填：指定某人的顏色，沒寫的自動配
+[colors]
+"阿芳" = "#ff6b9a"
+
+# 選填：校對和猜名字用的語言模型，OpenAI 相容的都可以
+[llm]
+base_url = ""                  # 例如 http://localhost:8000/v1
+model = ""
+api_key_env = "LLM_API_KEY"    # 金鑰放環境變數，不要寫在這裡

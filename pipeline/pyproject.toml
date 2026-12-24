@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shangzi-subs"
+version = "1.0.0"
+description = "多人搶話的影片：語音辨識、校對、認出誰在說話，輸出有名字和顏色的字幕"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "soundfile>=0.12",
+  "opencc-python-reimplemented>=0.1.7",
+  "sherpa-onnx>=1.10",
+  "static-ffmpeg>=2.7",
+]
+
+[project.optional-dependencies]
+# 語音辨識，需要 NVIDIA 顯示卡
+asr = [
+  "moss-transcribe-diarize[torch-runtime] @ git+https://github.com/OpenMOSS/MOSS-Transcribe-Diarize.git@79c675f0670cc2f824bcbcdd98263704f40f1f7e",
+]
+# 讀影片畫面上的字卡
+cards = ["rapidocr-onnxruntime>=1.4"]
+dev = ["pytest"]
+
+[project.scripts]
+subs = "subs.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["subs*"]
+
+[tool.setuptools.package-data]
+subs = ["template/*.toml"]
